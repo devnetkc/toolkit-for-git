@@ -1,3 +1,5 @@
+Deprecated. This project is no longer maintained.
+
 <!-- markdownlint-disable -->
 ![Toolkit for Git logo](https://github.com/V-Network-Solutions/toolkit-for-git/blob/master/static/images/extension-icon.png?raw=true)
 <!-- markdownlint-restore -->
